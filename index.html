@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web de repaso de JavaScript</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Repaso de JavaScript Molón</h1>
+        <p>Repaso de JavaScript</p>
+    </header>
+
+    <main class="contenido">
+
+        <section id="variables">
+            <h2>Variables y tipos</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Las variables son nombres que usamos para guardar esos datos. Usamos let para las cosas que cambian y const para las cosas que no. Los tipos son básicamente números, textos y booleanos.</p>
+            </div>
+            <div class="codigo">
+                <h3>Ejemplo:</h3>
+                <pre><code>let edad = 18;
+const nombre = "Juan";
+let aprobado = true;</code></pre>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Aquí guardamos un número en "edad", un texto en "nombre" y un valor de verdadero en "aprobado". Como el nombre es una constante, no podríamos cambiarlo luego.</p>
+            </div>
+        </section>
+
+        <section id="operadores">
+            <h2>Operadores</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Son los símbolos que usamos para hacer cuentas o comparar. Los hay para sumar o para restar, y también para ver si dos cosas son iguales o para saber cuál es más grande.</p>
+            </div>
+            <div class="codigo">
+                <h3>Ejemplo:</h3>
+                <pre><code>let suma = 5 + 5;
+let comparacion = 10 > 5;</code></pre>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Primero suma 5 y 5 para guardarlo en la variable "suma". Luego mira si 10 es mayor que 5 y guarda el resultado en "comparacion".</p>
+            </div>
+        </section>
+
+        <section id="condicionales">
+            <h2>Condicionales</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Sirven para que el programa decida qué es lo qué tiene qué hacer. Si se cumple una condición hace una cosa, y si no, hace otra cosa distinta.</p>
+            </div>
+            <div class="codigo">
+                <h3>Ejemplo:</h3>
+                <pre><code>let nota = 6;
+if (nota >= 5) {
+    console.log("Aprobado");
+} else {
+    console.log("Suspendido");
+}</code></pre>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Mira si la nota es un 5 o más. Como la nota es un 6, el programa escribirá en la consola la palabra "Aprobado".</p>
+            </div>
+        </section>
+
+        <section id="bucles">
+            <h2>Bucles</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Se usan para repetir un código muchas veces. El "for" es el más típico y sirve para contar vueltas.</p>
+            </div>
+            <div class="codigo">
+                <h3>Ejemplo:</h3>
+                <pre><code>for (let i = 0; i < 5; i++) {
+    console.log("Vuelta " + i);
+}</code></pre>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Este código va a contar desde el 0 hasta el 4 y escribirá en la consola el número de vuelta en cada paso.</p>
+            </div>
+        </section>
+
+        <section id="arrays">
+            <h2>Arrays</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Es una lista donde puedes guardar varias cosas juntas bajo un mismo nombre. Acuérdate de que la primera posición de la lista es siempre la 0.</p>
+            </div>
+            <div class="codigo">
+                <h3>Ejemplo:</h3>
+                <pre><code>let alumnos = ["Dani", "Sara", "Pepe"];
+let primero = alumnos[0];</code></pre>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Crea una lista con tres nombres. Luego guardamos en 'primero' el nombre que esté en la posición cero, que en este caso es "Dani".</p>
+            </div>
+        </section>
+
+        <section id="funciones">
+            <h2>Funciones</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Son trozos de código que escribes una vez y los puedes usar cuando quieras llamándolos por su nombre.</p>
+            </div>
+            <div class="codigo">
+                <h3>Ejemplo:</h3>
+                <pre><code>function saludar(nombre) {
+    return "Hola " + nombre;
+}
+let mensaje = saludar("Marc");</code></pre>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Hemos hecho una función que recibe un nombre y devuelve un saludo. Al final llamamos a la función con "Marc" y guardamos el saludo en 'mensaje'.</p>
+            </div>
+        </section>
+
+        <section id="dom">
+            <h2>DOM</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Es la forma que tiene JavaScript de entrar en el HTML para cambiar textos, colores o lo que quieras de la página.</p>
+            </div>
+            <div class="interactivo">
+                <h3>Prueba interactiva:</h3>
+                <p id="parrafo-dom">Texto por defecto.</p>
+                <button id="btn-cambiar">Cambiar con JS</button>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Usa un comando para buscar el párrafo por su ID y le cambia el texto cuando pulsas el botón verde.</p>
+            </div>
+        </section>
+
+        <section id="eventos">
+            <h2>Eventos</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Son las acciones que hace el usuario, como hacer un clic, mover el ratón o al pulsar una tecla.</p>
+            </div>
+            <div class="interactivo">
+                <h3>Prueba interactiva:</h3>
+                <div id="zona-raton" style="border: 2px dashed #ccc; padding: 20px;">
+                    Pasa el ratón por aquí
+                </div>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Detecta cuando el ratón entra y se sale del recuadro. Al entrar cambia el color del fondo y el texto del aviso que sale.</p>
+            </div>
+        </section>
+
+        <section id="math">
+            <h2>Math</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Es una herramienta de JavaScript para hacer cosas de mates, como redondear números o sacar un número al azar.</p>
+            </div>
+            <div class="codigo">
+                <h3>Ejemplo:</h3>
+                <pre><code>let decimal = 5.9;
+let redondeo = Math.floor(decimal);
+let azar = Math.random();</code></pre>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Math.floor quita los decimales en 5.9 y lo deja en 5. Math.random saca un número aleatorio entre el 0 y el 1.</p>
+            </div>
+        </section>
+
+        <section id="strings">
+            <h2>Strings</h2>
+            <div class="bloque">
+                <h3>Explicación</h3>
+                <p>Sirven para trabajar con textos. Puedes saber cuántas letras tienen o cambiar todo a mayúsculas facilísimo.</p>
+            </div>
+            <div class="codigo">
+                <h3>Ejemplo:</h3>
+                <pre><code>let texto = "hola";
+let largo = texto.length;
+let grito = texto.toUpperCase();</code></pre>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Cuenta las letras de "hola" y luego crea una versión del texto que está todo en mayúsculas.</p>
+            </div>
+        </section>
+
+        <section id="fechas">
+            <h2>Fechas</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Para usar fechas creamos un objeto Date. Te da la hora y el día de hoy.</p>
+            </div>
+            <div class="codigo">
+                <h3>Ejemplo:</h3>
+                <pre><code>let hoy = new Date();
+let año = hoy.getFullYear();</code></pre>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Crea una variable con la fecha de este momento y luego coge solo el número del año en el que estamos.</p>
+            </div>
+        </section>
+
+        <section id="formularios">
+            <h2>Formularios</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>JavaScript se usa para leer lo que el usuario escribe en los cuadros de texto y de esta forma comprobar si está bien o no.</p>
+            </div>
+            <div class="interactivo">
+                <h3>Prueba interactiva:</h3>
+                <input type="text" id="campo-nombre" placeholder="Tu nombre">
+                <button id="btn-form">Saludar</button>
+                <p id="resultado-form"></p>
+            </div>
+            <div class="bloque">
+                <h3>¿Qué hace este código?</h3>
+                <p>Lee lo que escribes en el input usando ".value" y luego lo pinta debajo con un mensaje de bienvenida personalizado.</p>
+            </div>
+        </section>
+
+        <section id="errores">
+            <h2>Errores típicos</h2>
+            <div class="bloque">
+                <h3>Explicación:</h3>
+                <p>Cosas que me pasan a menudo</p>
+                <ul style="margin-left: 20px;">
+                    <li>Escribir mal las mayúsculas, ya que JavaScript con eso no perdona.</li>
+                    <li>Usar un solo = para comparar en vez de ==.</li>
+                    <li>Olvidarse de poner ".value" al leer un input.</li>
+                    <li>No poner las comillas en los textos.</li>
+                    <li>Poner el mismo nombre a una variable, cuando ya había usado ese nombre para otra variable.</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Apuntes de JavaScript Guapos</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

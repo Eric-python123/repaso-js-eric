@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    color: #19dae8;
+    padding: 20px;
+}
+
+.menu ul {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+section {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.codigo {
+    background: #f4f4f4;
+    padding: 10px;
+}
+
+.interactivo {
+    background: #20dc58;
+    padding: 15px;
+    border: 1px solid #bce;
+}
